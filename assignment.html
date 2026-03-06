@@ -1,0 +1,29 @@
+<h2>Select Character</h2>
+
+<select id="character">
+<option value="">Select Character</option>
+<option value="garfield">Garfield</option>
+<option value="odie">Odie</option>
+<option value="nermal">Nermal</option>
+<option value="pooky">Pooky</option>
+<option value="jon">Jon</option>
+</select>
+
+<br><br>
+
+<img id="image" width="200">
+
+<script>
+
+document.getElementById("character").onchange = function(){
+
+var name = this.value;
+
+document.getElementById("image").src = "images/" + name + ".jpg";
+
+}
+
+</script>
+
+</body>
+</html>
